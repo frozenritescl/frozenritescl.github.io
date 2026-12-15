@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "cl.frozenrites.app",
+    "sha256_cert_fingerprints": [
+      "4A:65:62:0F:87:09:3E:F7:A3:D1:90:1A:0B:05:39:F1:7D:0B:A6:74:69:E9:9C:A1:0F:AA:41:DA:9E:92:65:95"
+    ]
+  }
+}]
