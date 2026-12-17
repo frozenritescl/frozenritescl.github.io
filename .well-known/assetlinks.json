@@ -1,10 +1,15 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "cl.frozenrites.app",
-    "sha256_cert_fingerprints": [
-      "4A:65:62:0F:87:09:3E:F7:A3:D1:90:1A:0B:05:39:F1:7D:0B:A6:74:69:E9:9C:A1:0F:AA:41:DA:9E:92:65:95"
-    ]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cl.frozenrites.app",
+      "sha256_cert_fingerprints": [
+        "CB:CF:00:78:9D:37:94:AB:60:5A:DE:EA:30:F2:5D:C9:C1:7E:0F:02:D6:06:02:11:9F:86:F6:CC:C6:1F:8B:9D",
+        "4A:65:62:0F:87:09:3E:F7:A3:D1:90:1A:0B:05:39:F1:7D:0B:A6:74:69:E9:9C:A1:0F:AA:41:DA:9E:92:65:95"
+      ]
+    }
   }
-}]
+]
